@@ -1,0 +1,12 @@
+class Solution:
+    def isPrime(self, n):
+        if n <= 1:
+            return False
+        for i in range(2, n):
+            if n % i == 0:
+                return False
+        return True
+        
+n=int(input())
+sol=Solution()
+print(sol.isPrime(n))
